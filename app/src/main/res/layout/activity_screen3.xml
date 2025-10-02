@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".activity.Screen3Activity">
+
+    <Button
+        android:id="@+id/btnChangeBonusIcon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/change_bonus_icon"
+        style="@style/Text16"
+        android:layout_marginHorizontal="20dp" />
+
+    <Button
+        android:id="@+id/btnChangeDefaultIcon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:text="@string/change_default_icon"
+        style="@style/Text16"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>

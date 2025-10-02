@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Meera Rajpopat App</string>
+
+    <string name="screen_3">Screen 3</string>
+    <string name="screen_2">Screen 2</string>
+    <string name="screen_1">Screen 1</string>
+    <string name="enter_count">Enter Count</string>
+    <string name="prepare">Prepare</string>
+    <string name="part_1">PART 1</string>
+    <string name="part_2">PART 2</string>
+    <string name="submit">Submit</string>
+    <string name="_1">1</string>
+    <string name="change_bonus_icon">Change to Bonus Icon</string>
+    <string name="change_default_icon">Change to Default Icon</string>
+</resources>
